@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "Regex Link Finder",
+  "version": "1.0",
+  "description": "Find links on a page that match a regex pattern",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage",
+    "downloads"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Find Links with Regex"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "run_at": "document_end"
+    }
+  ]
+}

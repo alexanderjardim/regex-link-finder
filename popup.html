@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Regex Link Finder</h2>
+        
+        <div class="input-section">
+            <label for="regexInput">Enter Regex Pattern:</label>
+            <input type="text" id="regexInput" placeholder="e.g., https://github\.com/.*">
+            <div class="button-group">
+                <button id="findLinks">Find Links</button>
+                <button id="listAllLinks">List All Links</button>
+            </div>
+        </div>
+        
+        <div class="results-section">
+            <div id="status"></div>
+            <div id="export-section" class="export-section" style="display: none;">
+                <div class="export-controls">
+                    <label for="exportFormat">Export format:</label>
+                    <select id="exportFormat">
+                        <option value="urls-only">URLs only</option>
+                        <option value="urls-and-text">URLs with text</option>
+                        <option value="detailed">Detailed (URL, text, domain)</option>
+                    </select>
+                    <button id="exportBtn">Export to TXT</button>
+                </div>
+            </div>
+            <div id="results"></div>
+        </div>
+    </div>
+    
+    <script src="popup.js"></script>
+</body>
+</html>
